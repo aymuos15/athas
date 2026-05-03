@@ -105,6 +105,7 @@
   "devDependencies": {
     "@commitlint/cli": "^19.8.1",
     "@derekstride/tree-sitter-sql": "^0.3.11",
+    "@pfoerster/tree-sitter-latex": "^0.3.0",
     "@tailwindcss/vite": "^4.1.17",
     "@tauri-apps/cli": "^2.10.1",
     "@tlaplus/tree-sitter-tlaplus": "^1.0.0",

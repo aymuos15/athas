@@ -1,6 +1,5 @@
 {
   "lockfileVersion": 1,
-  "configVersion": 0,
   "workspaces": {
     "": {
       "name": "athas-monorepo",
@@ -67,6 +66,7 @@
       "devDependencies": {
         "@commitlint/cli": "^19.8.1",
         "@derekstride/tree-sitter-sql": "^0.3.11",
+        "@pfoerster/tree-sitter-latex": "^0.3.0",
         "@tailwindcss/vite": "^4.1.17",
         "@tauri-apps/cli": "^2.10.1",
         "@tlaplus/tree-sitter-tlaplus": "^1.0.0",
@@ -543,6 +543,8 @@
     "@oxlint/binding-win32-ia32-msvc": ["@oxlint/binding-win32-ia32-msvc@1.55.0", "", { "os": "win32", "cpu": "ia32" }, "sha512-gzkk4zE2zsE+WmRxFOiAZHpCpUNDFytEakqNXoNHW+PnYEOTPKDdW6nrzgSeTbGKVPXNAKQnRnMgrh7+n3Xueg=="],
 
     "@oxlint/binding-win32-x64-msvc": ["@oxlint/binding-win32-x64-msvc@1.55.0", "", { "os": "win32", "cpu": "x64" }, "sha512-ZFALNow2/og75gvYzNP7qe+rREQ5xunktwA+lgykoozHZ6hw9bqg4fn5j2UvG4gIn1FXqrZHkOAXuPf5+GOYTQ=="],
+
+    "@pfoerster/tree-sitter-latex": ["@pfoerster/tree-sitter-latex@0.3.0", "", { "dependencies": { "nan": "^2.16.0" } }, "sha512-z9yyMBzvFNQ07tv5J7WYH9+lDPNPmDq7Tr7NOgLeoQMLuaQWokVcA8zjJBLuKHp0M7h2t01uYPnZwGEL7rU7Ww=="],
 
     "@phosphor-icons/react": ["@phosphor-icons/react@2.1.10", "", { "peerDependencies": { "react": ">= 16.8", "react-dom": ">= 16.8" } }, "sha512-vt8Tvq8GLjheAZZYa+YG/pW7HDbov8El/MANW8pOAz4eGxrwhnbfrQZq0Cp4q8zBEu8NIhHdnr+r8thnfRSNYA=="],
 

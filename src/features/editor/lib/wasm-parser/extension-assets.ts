@@ -7,6 +7,7 @@ const QUERY_FOLDER_BY_LANGUAGE: Record<string, string> = {
   mdx: "markdown",
   csharp: "c_sharp",
   scheme: "elisp",
+  latex: "latex",
 };
 
 const PARSER_FOLDER_BY_LANGUAGE: Record<string, string> = {

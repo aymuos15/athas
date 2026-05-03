@@ -28,6 +28,10 @@ export function detectLanguageFromPath(filePath: string): string {
 
   // Fallback to static map for unsupported languages
   const languageMap: Record<string, string> = {
+    tex: "latex",
+    ltx: "latex",
+    cls: "latex",
+    sty: "latex",
     // Unsupported languages that might be added in the future
     scss: "scss",
     sass: "sass",
@@ -35,7 +39,6 @@ export function detectLanguageFromPath(filePath: string): string {
     xml: "xml",
     svg: "xml",
     rst: "restructuredtext",
-    tex: "latex",
     scala: "scala",
     hs: "haskell",
     ml: "ocaml",

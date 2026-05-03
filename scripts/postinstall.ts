@@ -72,6 +72,7 @@ const BUNDLED_PARSERS: Record<string, ParserSource> = {
   javascript: { package: "tree-sitter-javascript" },
   json: { package: "tree-sitter-json" },
   kotlin: { package: "tree-sitter-kotlin" },
+  latex: { package: "@pfoerster/tree-sitter-latex" },
   lua: { package: "tree-sitter-lua" },
   markdown: {
     package: "@tree-sitter-grammars/tree-sitter-markdown",
